@@ -102,42 +102,33 @@ Claude reasons through all 11 factors before selecting a team:
 ---
 
 ## 📁 Project Structure
-
-
-
-
-
-
-
-
-
-
+```
 ipl-fantasy-ai/
 ├── README.md
 ├── backend/
 │   ├── .env.example
 │   ├── requirements.txt
 │   └── app/
-│       ├── main.py              # FastAPI app entry point
-│       ├── database.py          # PostgreSQL connection
+│       ├── main.py
+│       ├── database.py
 │       ├── models/
-│       │   └── db_models.py     # SQLAlchemy table definitions
+│       │   └── db_models.py
 │       ├── routes/
-│       │   ├── matches.py       # GET /matches, toss endpoints
-│       │   ├── players.py       # GET /players, credit endpoints
-│       │   └── team.py          # POST /team/generate
+│       │   ├── matches.py
+│       │   ├── players.py
+│       │   └── team.py
 │       └── services/
-│           ├── cricket_api.py   # CricAPI integration
-│           └── ai_service.py    # Claude AI prompt + team generation
+│           ├── cricket_api.py
+│           └── ai_service.py
 └── frontend/
-└── src/
-├── App.jsx              # Route definitions
-├── api.js               # Backend API calls
-└── pages/
-├── MatchSelector.jsx  # Match list with date sorting
-├── TeamBuilder.jsx    # Credit input + team config
-└── TeamResult.jsx     # AI team display
-
+    └── src/
+        ├── App.jsx
+        ├── api.js
+        └── pages/
+            ├── MatchSelector.jsx
+            ├── TeamBuilder.jsx
+            └── TeamResult.jsx
+```
 
 
 
